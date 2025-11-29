@@ -1,0 +1,139 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  th {
+    background-color: #f4f4f4;
+  }
+  
+  button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+ /* AdminDashboard.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: #2c3e50;
+  }
+  
+  h2 {
+    text-align: center;
+    /* color: #7f8c8d; */
+    margin-top: 20px;
+  }
+  
+  table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+  }
+  
+  table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+  }
+  
+  table th {
+    background-color: #3498db;
+    color: white;
+  }
+  
+  table tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  
+  table tr:hover {
+    background-color: #f1c40f;
+  }
+  
+  table td {
+    font-size: 14px;
+    color: #2c3e50;
+  }
+  
+  table td:last-child {
+    color: #27ae60; /* Green for balance */
+  }
+  .active {
+    color: green;
+    font-weight: bold;
+  }
+  
+  .deactivated {
+    color: red;
+    font-weight: bold;
+  }
+  
+  .activate-btn {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  
+  .deactivate-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    opacity: 0.8;
+  }
+  /* Add this to your existing CSS */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin: 20px auto;
+}
+
+/* Ensure the table does not shrink and allows scrolling */
+table {
+  width: 100%;
+  min-width: 800px; /* Adjust based on your table content */
+  border-collapse: collapse;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+
+  
+  @media (max-width: 768px) {
+    table {
+      width: 100%;
+    }
+  
+    table th, table td {
+      padding: 8px;
+      font-size: 12px;
+    }
+  }
+    

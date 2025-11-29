@@ -1,0 +1,30 @@
+import React, { useState } from 'react';
+import axios from 'axios';
+
+const Login = ({ setUser }) => {
+    const [username, setUsername] = useState('');
+    const [password, setPassword] = useState('');
+
+    const handleLogin = async () => {
+        try {
+            const response = await axios.post('http://localhost:8080/bank/login', null, {
+                params: { username, password }
+            });
+            setUser(response.data);
+            alert("Login successful!");
+        } catch (error) {
+            alert("Invalid credentials");
+        }
+    };
+
+    return (
+        <div>
+            <h2>Login</h2>
+            <input type="text" placeholder="Username" onChange={(e) => setUsername(e.target.value)} />
+            <input type="password" placeholder="Password" onChange={(e) => setPassword(e.target.value)} />
+            <button onClick={handleLogin}>Login</button>
+        </div>
+    );
+};
+
+export default Login;

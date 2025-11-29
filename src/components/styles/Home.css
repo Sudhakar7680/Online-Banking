@@ -1,0 +1,131 @@
+.home-container {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+  }
+  
+  .hero {
+    /* background: linear-gradient(135deg, #4d739d, #966b9f); */
+    color: white;
+    padding: 60px;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+    color: white;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+  }
+  
+  .btn-primary {
+    background: white;
+    color: #007bff;
+    padding: 10px 20px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .about {
+    padding: 40px;
+  }
+  
+  .about img {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+  
+  .features {
+    margin: 40px 0;
+  }
+  
+  .features h2 {
+    font-size: 2rem;
+  }
+  
+  .feature-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .feature {
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .feature img {
+    width: 100%;
+    border-radius: 10px;
+    height: 35%;
+  }
+  
+  .benefits {
+    /* background: linear-gradient(135deg, #beb1a6, #6b979f94); */
+    padding: 40px;
+  }
+  
+  .benefits h2 {
+    font-size: 2rem;
+  }
+  
+  .benefits ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .benefits li {
+    font-size: 1.2rem;
+    margin: 10px 0;
+  }
+  .feature-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  
+  .feature-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(1, 1, 1, 1);
+    padding: 20px;
+    text-align: center;
+    width: 250px;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .feature-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .feature-card img {
+    /* width: 100px; */
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+  
+  .feature-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: black;
+  }
+  
+  .feature-card p {
+    font-size: 0.9rem;
+    color: #0f0a0a;
+  }
+  
+  /* body{
+    background-color: #555;
+    color: white;
+  } */
